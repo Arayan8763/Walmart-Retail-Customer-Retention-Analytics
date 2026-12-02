@@ -1,13 +1,11 @@
 # 🛒 Retail Customer Retention Analytics – Walmart (Power BI)
 
-![Power BI](https://shields.io)
-![Data Modeling](https://shields.io)
-![DAX](https://shields.io)
+
 
 ## 📌 Project Overview
 With growing competition from Amazon, Target, and other major retailers, retaining existing customers is a critical priority for **Walmart**. While Walmart collects vast amounts of data across stores, e-commerce, and loyalty programs, fragmented reporting limits actionable decision-making.
 
-This **Customer Retention Analytics Dashboard** consolidates multi-source retail data into an interactive, 4-page Power BI report to uncover churn drivers, evaluate loyalty & promotion effectiveness, and identify high-value at-risk customers.
+This **Customer Retention Analytics Dashboard** consolidates multi-source retail data into an interactive, 5-page Power BI report to uncover churn drivers, evaluate loyalty & promotion effectiveness, and identify high-value at-risk customers.
 
 ---
 
@@ -45,42 +43,16 @@ The project integrates **5 relational CSV datasets** cleaned and transformed usi
 
 ---
 
-## 📊 Dashboard Architecture (4 Pages)
-1. **Page 1 – Executive KPIs & Churn Overview:** Displays Churn Rate, Average CLV, Repeat Rate, Customer Conversion Funnel (*Total $\rightarrow$ Repeat $\rightarrow$ Churned*), and churn breakdowns by Region, Income, Channel, and Loyalty Tier.
-2. **Page 2 – Loyalty & Promotion Impact:** Analyzes promotion adoption %, average spend with vs. without promotions, churn across loyalty tiers, and a clustered column comparison of *Points Earned vs. Points Redeemed*.
-3. **Page 3 – Store & Channel Insights:** Evaluates average transaction value and churn rate by `Store_Type`, along with the correlation between `Opening_Year` and retention.
-4. **Page 4 – Customer Segmentation & CLV:** Maps *CLV vs. Days Since Last Purchase* to pinpoint high-value at-risk customers and highlights top product categories (*Groceries, Electronics, Apparel, Home & Living*) among loyal buyers.
-
+## 📊 Dashboard Architecture (5 Pages)
+1. **Page 1 –  Churn & Retention Metrics:** Displays Churn Rate, Average CLV, Repeat Rate, Customer Conversion Funnel (*Total $\rightarrow$ Repeat $\rightarrow$ Churned*), and churn breakdowns by Region, Income, Channel, and Loyalty Tier.
+2. **Page 2 – Repeat Purchase Analysis:** Analyzes promotion adoption %, average spend with vs. without promotions, churn across loyalty tiers, and a clustered column comparison of *Points Earned vs. Points Redeemed*.
+3. **Page 3 – Promotion & Loyalty Impact:** Evaluates average transaction value and churn rate by `Store_Type`, along with the correlation between `Opening_Year` and retention.
+4. **Page 4 – Store & Channel Performance vs Retention:** Maps *CLV vs. Days Since Last Purchase* to pinpoint high-value at-risk customers and highlights top product categories (*Groceries, Electronics, Apparel, Home & Living*) among loyal buyers.
+5. **Page 5 – Customer Lifetime Value:
 ---
 
-## 💡 Key Insights & Recommendations
-*(Update the placeholders below with your exact dashboard numbers before publishing)*
+## 💡 Top 3 Recommendations
 
-* **Overall Churn & CLV:** Overall churn stands at **[X%]** with an average CLV of **$[X]**.
-* **1. Prioritize High-CLV At-Risk Customers:** Target High-CLV shoppers whose *Days Since Last Purchase* exceeds **[X days]** with personalized win-back offers to prevent inactivity churn.
-* **2. Strengthen Underperforming Channels:** Address higher churn in **[Online / Specific Store Type]** through targeted post-purchase engagement and exclusive channel bundles.
-* **3. Boost Loyalty Redemption:** Bridge the gap between points earned and redeemed in the **[Basic / Plus]** tiers by introducing automated point-expiry reminders and instant checkout redemption.
-
----
-
-## 📸 Dashboard Screenshots
-> *Tip: Create an `assets/` or `screenshots/` folder in your repo and link your dashboard images here:*
-> ```markdown
-> ![Executive Summary](screenshots/page1_kpis.png)
-> ![Loyalty & Promotions](screenshots/page2_loyalty.png)
-> ```
-
----
-
-## 🎥 Video Walkthrough
-* **Project Explanation Video:** [Watch Video Walkthrough on Google Drive](YOUR_GOOGLE_DRIVE_LINK_HERE)
-
----
-
-## 🚀 How to Use This Repository
-1. Clone the repository:
-   ```bash
-   git clone https://github.com
-   ```
-2. Open the `.pbix` file in **Microsoft Power BI Desktop**.
-3. Use the interactive slicers (**Region, Channel, Income Level, Loyalty Tier**) on any page to explore specific customer segments.
+* **1. Prioritize High-CLV At-Risk Customers:
+* **2. Strengthen Underperforming Channels:
+* **3. Boost Loyalty Redemption:
