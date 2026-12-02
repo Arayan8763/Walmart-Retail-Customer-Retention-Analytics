@@ -44,11 +44,11 @@ The project integrates **5 relational CSV datasets** cleaned and transformed usi
 ---
 
 ## 📊 Dashboard Architecture (5 Pages)
-1. **Page 1 –  Churn & Retention Metrics:** Displays Churn Rate, Average CLV, Repeat Rate, Customer Conversion Funnel (*Total $\rightarrow$ Repeat $\rightarrow$ Churned*), and churn breakdowns by Region, Income, Channel, and Loyalty Tier.
+1. **Page 1 –  Churn & Retention Metrics:** Displays Overall Churn Rate, Total Customers → Repeat Customers → Churned, (*Total $\rightarrow$ Repeat $\rightarrow$ Churned*), and churn breakdowns by Region, Income, Channel, and Loyalty Tier.
 2. **Page 2 – Repeat Purchase Analysis:** Analyzes promotion adoption %, average spend with vs. without promotions, churn across loyalty tiers, and a clustered column comparison of *Points Earned vs. Points Redeemed*.
 3. **Page 3 – Promotion & Loyalty Impact:** Evaluates average transaction value and churn rate by `Store_Type`, along with the correlation between `Opening_Year` and retention.
 4. **Page 4 – Store & Channel Performance vs Retention:** Maps *CLV vs. Days Since Last Purchase* to pinpoint high-value at-risk customers and highlights top product categories (*Groceries, Electronics, Apparel, Home & Living*) among loyal buyers.
-5. **Page 5 – Customer Lifetime Value:
+5. **Page 5 – Customer Lifetime Value:** Maps *CLV vs. Days Since Last Purchase* to pinpoint high-value at-risk customers and highlights top product categories (*Groceries, Electronics, Apparel, Home & Living*) among loyal buyers.
 ---
 
 ## 💡 Top 3 Recommendations
