@@ -44,12 +44,11 @@ The project integrates **5 relational CSV datasets** cleaned and transformed usi
 ---
 
 ## 📊 Dashboard Architecture (5 Pages)
-1. **Page 1 –  Churn & Retention Metrics:** Displays Overall Churn Rate, Total Customers → Repeat Customers → Churned, (*Total $\rightarrow$ Repeat $\rightarrow$ Churned*), and churn breakdowns by Region, Income, Channel, and Loyalty Tier.
-2. **Page 2 – Repeat Purchase Analysis:** Analyzes promotion adoption %, average spend with vs. without promotions, churn across loyalty tiers, and a clustered column comparison of *Points Earned vs. Points Redeemed*.
-3. **Page 3 – Promotion & Loyalty Impact:** Evaluates average transaction value and churn rate by `Store_Type`, along with the correlation between `Opening_Year` and retention.
-4. **Page 4 – Store & Channel Performance vs Retention:** Maps *CLV vs. Days Since Last Purchase* to pinpoint high-value at-risk customers and highlights top product categories (*Groceries, Electronics, Apparel, Home & Living*) among loyal buyers.
-5. **Page 5 – Customer Lifetime Value:** Maps *CLV vs. Days Since Last Purchase* to pinpoint high-value at-risk customers and highlights top product categories (*Groceries, Electronics, Apparel, Home & Living*) among loyal buyers.
----
+1. **Page 1 –  Churn & Retention Metrics:** Displays Overall Churn Rate, Total Customers → Repeat Customers → Churned and churn breakdowns by Region, Income, Channel, and Loyalty Tier.
+2. **Page 2 – Repeat Purchase Analysis:** Most Purchased by Product Category, Customer Count by Purchase Tier, Avg Purchase Frequency by Age Group, Avg Purchase Frequency by Loyalty Tier and Avg Purchase Frequency by Region.
+3. **Page 3 – Promotion & Loyalty Impact:** % of transactions with promotion applied, Avg Purchase Amount With Promotion and Avg Purchase Amount Without Promotion by Promotion Applied, Churn Rate by Loyalty Tier, Redemption Rate and Churn Rate by Loyalty Tier and Total Points Earned and Total Points Redeemed by Loyalty Tier.
+4. **Page 4 – Store & Channel Performance vs Retention:** Churn Rate by Store Type, Avg Transaction Amount by Store Type and Retention Rate by Store Opening Year.
+5. **Page 5 – Customer Lifetime Value:** Avg CLV by Loyalty Tier & Region, High CLV Customer, Low CLV Customer and CLV Vs Days Since Last Purchase.
 
 ## 💡 Top 3 Recommendations
 
